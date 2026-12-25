@@ -1,1 +1,19 @@
+Task 9 – SOC Helpdesk Setup (osTicket) & Phishing Incident Response (osTicket)
 
+Responsibilities:
+Managed agent accounts in the osTicket Admin Panel.
+Organized agents under the Support department.
+
+Result: Set up 5 active agent accounts for ticket handling.
+
+With the team in place, I handled a full incident ticket.
+
+
+Responsibilities:
+Triaged a simulated phishing report as High severity credential compromise.
+Documented IOCs: sender hr-payroll@corp-update[.]com and a credential-harvesting URL.
+Communicated containment steps to the user: password reset, session revocation, MFA enforcement and domain blocking.
+
+Result: Closed Ticket #540317 about 9 minutes after it was opened.
+
+This exercise tied the earlier detection and analysis skills into one incident response workflow.
